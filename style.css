@@ -1,0 +1,141 @@
+.nav-bar{
+    background-color: #2a1a12;
+    color:white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left:20px;
+    padding-right:20px;
+    padding-bottom: 20px;
+}
+
+.nav-one{
+    display: flex;
+    flex-direction: row;
+    gap:6px;
+}
+
+.nav-two{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+} 
+
+.nav-img{
+    height:39px;
+    width:39px;
+    margin-top:10px;
+}
+
+body{
+    margin:0px;
+    height: 100vh;
+}
+
+.nav-btn{
+    color:white;
+    background-color: #c28e62;
+    height:30px;
+    width:90px;
+    border-radius:20px;
+    border:none;
+    margin-top:10px;
+}
+
+.home-section{
+    background-image: url('images/bg-coff.jpeg');
+    color:white;
+    height:100%;
+    background-repeat: no-repeat;
+    margin-top:-16px;
+    padding-left:30px;
+    padding-top:55px;
+}
+
+.home-btn{
+    height:30px;
+    width:145px;
+    border-radius:20px;
+    color:white;
+    background-color: #c8824f;
+    border:none;
+}
+
+.box-img{
+    height:50px;
+    width:50px;
+    border-radius: 25px;
+    margin-top:20px;
+}
+
+.box{
+    display:flex;
+    flex-direction: row;
+    gap:8px;
+}
+
+.boxes{
+    display: flex;
+    flex-direction: row;
+    margin-top:-280px;
+    background-color: #fcf7f6;
+    padding-left:30px;
+    padding-right: 30px;
+    justify-content: space-between;
+}
+
+.images-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.images-section img{
+    height:250px;
+    width: 250px;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+
+.images-section button{
+    height: 35px;
+    width: 145px;
+    border-radius: 20px;
+    border:none;
+    background-color: #291b12;
+    color: white;
+}
+
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #814b21;
+    color:white;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.footer button{
+    background-color: #cb8351;
+    color:white;
+    border-radius: 20px;
+    border:none;
+    height:35px;
+    width: 120px;
+    text-transform: capitalize;
+    margin-top: 20px;
+}
+
+.footer-logo{
+    display: flex;
+    flex-direction: row;
+    gap:6px;
+}
+
+.footer-logo img{
+    height:40px;
+    width:40px;
+    margin-top: 10px;
+}
